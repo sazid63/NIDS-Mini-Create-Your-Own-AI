@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.parquet
+checkpoints/
+*.onnx
+.ipynb_checkpoints/
+*.onnx.data
+CICIDS_Flow.parquet
