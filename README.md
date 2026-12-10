@@ -24,6 +24,10 @@ Six rooms, in order. Each room has an illustration, a plain-language glossary, n
 
 The numbers quoted in the guide (99.66% accuracy, 80.7% Macro F1, 3,518,319 parameters) come from a real run of those files on the full dataset.
 
+## Run on Intel OpenVINO
+
+The [OpenVINO CPU demo](ai-project/OPENVINO.md) runs the same trained model with both runtimes and checks that their predictions agree.
+
 ## Read the guide
 
 ```bash
