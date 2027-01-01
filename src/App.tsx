@@ -364,7 +364,7 @@ export default function App() {
               Every number on this site comes from running the code in the <code className="font-mono">ai-project</code> folder on the full dataset. Your own numbers may differ a little.
             </p>
             <p className="m-0">
-              Created by <a className="font-bold text-ink" href="https://sazid63.netlify.app" target="_blank" rel="noopener noreferrer">Sajid Hossain</a>.
+              Created by <a className="font-bold text-ink" href="https://sazid63.pages.dev" target="_blank" rel="noopener noreferrer">Sajid Hossain</a>.
             </p>
           </div>
         </footer>
