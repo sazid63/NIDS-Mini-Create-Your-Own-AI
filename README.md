@@ -34,4 +34,4 @@ npm run dev
 ## Data and credits
 
 - Data: **CIC-IDS2017**, Canadian Institute for Cybersecurity. Sharafaldin, Lashkari and Ghorbani, "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization", ICISSP 2018. Used through the Hugging Face copy `rdpahalavan/CIC-IDS2017` (Apache-2.0).
-- Created by **Sajid Hossain** ([sazid63.netlify.app](https://sazid63.netlify.app)).
+- Created by **Sajid Hossain** ([sazid63.pages.dev](https://sazid63.pages.dev)).
